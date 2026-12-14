@@ -1,0 +1,19 @@
+/* Shared layout and effects for all story pages. */
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#08090e;color:#ece8dc;font:18px Georgia,serif}
+.chapter-two,.chapter-five{font-family:monospace}
+.site-header,.chapter-nav,main,footer{width:92%;max-width:760px;margin:1rem auto}
+.site-header{text-align:center}
+h1{font-size:clamp(2rem,7vw,4rem)}
+.story-panel{padding:1rem;line-height:1.7;background:#101720}
+.eyebrow,.chapter-label,footer{color:#5ce1e6;font:bold .8rem monospace}
+.character-line,.system-line{padding:.7rem;border-left:3px solid #5ce1e6}
+.system-line{color:#f3a4a7;border-color:#e54b55}
+/* Shared navigation buttons and image effects. */
+.chapter-nav{display:flex;justify-content:center;gap:.5rem}
+.chapter-nav a,.choice-button{padding:.5rem;color:#bdeef0;font:bold .85rem monospace}
+.choice-button{display:inline-block;background:#5ce1e6;border-radius:4px}
+.scene-image{width:100%;max-width:560px;filter:grayscale(.5);transition:.4s}
+.scene-image:hover{filter:sepia(.3);transform:scale(1.01)}
+.glitch-shake{animation:glitch .12s steps(2) infinite}
+@keyframes glitch{50%{transform:translateX(-3px)}}
